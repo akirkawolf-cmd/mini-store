@@ -1,0 +1,119 @@
+/* src/components/AppManager.module.css */
+.manager {
+  background: #0d1729;
+  border: 1px solid #26364d;
+  border-radius: 18px;
+  padding: 32px;
+}
+
+.title {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: white;
+}
+
+.table th {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 2px solid #26364d;
+  color: #8892b0;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #1a2840;
+  vertical-align: middle;
+}
+
+.table tr:hover td {
+  background: #08111f;
+}
+
+.iconPreview {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.editInput {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #26364d;
+  background: #08111f;
+  color: white;
+  font-size: 14px;
+  width: 100%;
+  min-width: 80px;
+  outline: none;
+}
+
+.editInput:focus {
+  border-color: #4f7df3;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.editButton,
+.deleteButton,
+.saveButton,
+.cancelButton {
+  padding: 4px 8px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.editButton {
+  background: #1a2840;
+  color: #8892b0;
+}
+
+.editButton:hover {
+  background: #26364d;
+  color: white;
+}
+
+.deleteButton {
+  background: #2a1520;
+  color: #ff4757;
+}
+
+.deleteButton:hover {
+  background: #3a1a2a;
+}
+
+.saveButton {
+  background: #1a2a1a;
+  color: #00d68f;
+}
+
+.saveButton:hover {
+  background: #2a3a2a;
+}
+
+.cancelButton {
+  background: #2a1520;
+  color: #ff4757;
+}
+
+.cancelButton:hover {
+  background: #3a1a2a;
+}

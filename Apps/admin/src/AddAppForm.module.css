@@ -1,0 +1,106 @@
+/* src/components/AddAppForm.module.css */
+.form {
+  background: #0d1729;
+  border: 1px solid #26364d;
+  border-radius: 18px;
+  padding: 32px;
+  margin-bottom: 24px;
+}
+
+.title {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.field {
+  margin-bottom: 20px;
+}
+
+.label {
+  display: block;
+  color: #8892b0;
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.input,
+.textarea,
+.categoryInput input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #26364d;
+  background: #08111f;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input:focus,
+.textarea:focus,
+.categoryInput input:focus {
+  border-color: #4f7df3;
+}
+
+.input.error,
+.textarea.error,
+.categoryInput input.error {
+  border-color: #ff4757;
+}
+
+.errorText {
+  color: #ff4757;
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+.textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+.categoryInput {
+  position: relative;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.cancelButton {
+  padding: 10px 24px;
+  border-radius: 12px;
+  border: 1px solid #26364d;
+  background: transparent;
+  color: #8892b0;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cancelButton:hover {
+  border-color: #4f7df3;
+  color: white;
+}
+
+.submitButton {
+  padding: 10px 24px;
+  border-radius: 12px;
+  border: none;
+  background: #4f7df3;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submitButton:hover {
+  background: #3a5fcc;
+}
